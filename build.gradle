@@ -1,0 +1,17 @@
+
+buildscript {
+    dependencies {
+        // NOTE: Android Gradle Plugin version is defined in settings via plugins block in module
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
